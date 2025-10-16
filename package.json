@@ -1,0 +1,15 @@
+{
+  "name": "whiteboard-backend",
+  "version": "1.0.0",
+  "description": "WebSocket-Backend für Nextcloud Whiteboard",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0",
+    "jsonwebtoken": "^9.0.0"
+  },
+  "license": "AGPL-3.0"
+}
